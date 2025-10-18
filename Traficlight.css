@@ -1,0 +1,34 @@
+
+   .traffic-light {
+    height: 300px; /* Tall enough to hold all three lights */
+    width: 100px;  
+    background-color: black;
+    border-radius: 20px;
+    padding: 10px;
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+   justify-content: space-around; 
+ }
+
+
+.light {
+    height: 80px;
+    width: 80px;
+    border-radius: 50%; /* Make the lights circular */
+}
+
+/* Colors for each light */
+.red {
+    background-color: red;
+}
+
+.yellow {
+    background-color: yellow;
+}
+
+.green {
+    background-color: green;
+}
+
+
